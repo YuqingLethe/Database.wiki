@@ -5,6 +5,16 @@
 * Set-oriented: Relation Tuple Attribute
 * Record-oriented: Record Type/File Record Field
 
+### 2. Functional Dependency
+y=f(x), y depends on the function of the x.  
+Dependency not only on one attribute, can be more than one --- candidate key
+
+### 3. Composite Key
+
+Foreign Key can be a single or composite key
+
+### 4. Multivalued dependency
+
 
 ***
 
@@ -13,6 +23,8 @@
 ### 1.Boyce–Codd normal form 3.5NF 
 
 (or BCNF or 3.5NF) is a normal form used in database normalization. It is a slightly stronger version of the third normal form (3NF). 
+
+### 2. Multivalued dependency
 
 # Query
 ### 1. Rules
