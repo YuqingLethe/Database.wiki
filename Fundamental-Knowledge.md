@@ -9,7 +9,12 @@
 ***
 
 
-# Qruay
+# Normalization
+### 1.Boyce–Codd normal form 3.5NF 
+
+(or BCNF or 3.5NF) is a normal form used in database normalization. It is a slightly stronger version of the third normal form (3NF). 
+
+# Query
 ### 1. Rules
 Each column definition will be terminated by a comma.
 The entire statement terminates with a right parenthesis.
